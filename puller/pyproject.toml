@@ -1,0 +1,26 @@
+[project]
+name = "puller"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "meatie>=0.1.23",
+    "pydantic>=2.11.7",
+    "requests>=2.32.5",
+    "streamable>=1.6.2",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.17.1",
+]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+ignore_missing_imports = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
